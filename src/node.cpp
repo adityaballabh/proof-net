@@ -35,6 +35,7 @@ Message parseMessage(string message, int node_cnt) {
 
 vector<pair<Message, Packet>> loadMessages(unordered_map<int, vector<int>> &adj, vector<int> &delays, int node_id) {
     vector<pair<Message, Packet>> msg_pkt_pairs;
+    unordered_set<int> logged_dests;
     string line, salt(SALT_LEN, 0), msg_id(PACKET_ID_LEN, 0);
     fs::path messages_path = fs::path(MESSAGES_DIR) / (INIT + TXT);
     ifstream in(messages_path);
@@ -44,16 +45,13 @@ vector<pair<Message, Packet>> loadMessages(unordered_map<int, vector<int>> &adj,
             continue;
         message.route = computeRoute(adj, node_id, message.dest);
         msg_id = generateId(PACKET_ID_LEN);
-        stringstream ss_sched;
-        ss_sched << "\nscheduled message. prev packet id: " << message.id << ", new packet id: " << msg_id << '\n';
-        cout << ss_sched.str();
+        cout << "\nscheduled send to node " << message.dest << " in " << message.delay << "s\n";
         message.id = msg_id;
 
         Packet packet;
-        stringstream ss_route;
-        ss_route << "computed route: ";
+        if (logged_dests.insert(message.dest).second)
+            cout << "computing routes to node " << message.dest << '\n';
         for (int hop : message.route) {
-            ss_route << hop << ' ';
             randombytes_buf(salt.data(), SALT_LEN);
             string hash_out = getHash(salt, hop);
             packet.salts.push_back(salt);
@@ -61,12 +59,8 @@ vector<pair<Message, Packet>> loadMessages(unordered_map<int, vector<int>> &adj,
             string enc_hash = getBase64Encoded((unsigned char *)hash_out.data(), crypto_hash_sha256_BYTES);
             packet.commitments.push_back(enc_hash);
         }
-        cout << ss_route.str();
 
         msg_pkt_pairs.push_back({message, packet});
-        stringstream ss_delay;
-        ss_delay << "\ndelay: " << message.delay << "s message: " << line << '\n';
-        cout << ss_delay.str();
         delays.push_back(message.delay);
     }
     return msg_pkt_pairs;
