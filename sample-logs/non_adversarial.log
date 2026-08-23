@@ -1,164 +1,166 @@
- Container docker-acct0-1  Recreate
- Container docker-acct1-1  Recreate
- Container docker-acct2-1  Recreate
- Container docker-acct1-1  Recreated
- Container docker-node4-1  Recreate
- Container docker-node1-1  Recreate
- Container docker-acct0-1  Recreated
- Container docker-node3-1  Recreate
- Container docker-node0-1  Recreate
- Container docker-node6-1  Recreate
- Container docker-acct2-1  Recreated
- Container docker-node2-1  Recreate
- Container docker-node5-1  Recreate
- Container docker-node1-1  Recreated
- Container docker-node4-1  Recreated
- Container docker-node0-1  Recreated
- Container docker-node6-1  Recreated
- Container docker-node3-1  Recreated
- Container docker-node5-1  Recreated
- Container docker-node2-1  Recreated
+generated docker/docker-compose.yml: node_cnt=7, acct_cnt=3
+ Container docker-acct0-1 Recreate 
+ Container docker-acct1-1 Recreate 
+ Container docker-acct2-1 Recreate 
+ Container docker-acct2-1 Recreated 
+ Container docker-node2-1 Recreate 
+ Container docker-node5-1 Recreate 
+ Container docker-acct1-1 Recreated 
+ Container docker-node1-1 Recreate 
+ Container docker-node4-1 Recreate 
+ Container docker-acct0-1 Recreated 
+ Container docker-node0-1 Recreate 
+ Container docker-node3-1 Recreate 
+ Container docker-node6-1 Recreate 
+ Container docker-node5-1 Recreated 
+ Container docker-node2-1 Recreated 
+ Container docker-node4-1 Recreated 
+ Container docker-node1-1 Recreated 
+ Container docker-node3-1 Recreated 
+ Container docker-node0-1 Recreated 
+ Container docker-node6-1 Recreated 
 Attaching to acct0-1, acct1-1, acct2-1, node0-1, node1-1, node2-1, node3-1, node4-1, node5-1, node6-1
+ Container docker-acct2-1 Starting 
+ Container docker-acct1-1 Starting 
+ Container docker-acct0-1 Starting 
+ Container docker-acct2-1 Started 
+ Container docker-node2-1 Starting 
+ Container docker-node5-1 Starting 
+ Container docker-acct1-1 Started 
+ Container docker-node1-1 Starting 
+ Container docker-node4-1 Starting 
+ Container docker-acct0-1 Started 
+ Container docker-node6-1 Starting 
+ Container docker-node3-1 Starting 
+ Container docker-node0-1 Starting 
+ Container docker-node5-1 Started 
 acct2-1  | 
 acct2-1  | received from 5: bootstrap_req
-acct0-1  | 
-acct0-1  | received from 0: bootstrap_req
+ Container docker-node2-1 Started 
+ Container docker-node0-1 Started 
+acct1-1  | 
+acct1-1  | received from 4: bootstrap_req
 acct0-1  | 
 acct0-1  | received from 6: bootstrap_req
+ Container docker-node4-1 Started 
+acct0-1  | 
+acct0-1  | received from 3: bootstrap_req
+ Container docker-node6-1 Started 
+ Container docker-node3-1 Started 
+acct1-1  | 
+acct1-1  | received from 1: bootstrap_req
+ Container docker-node1-1 Started 
 acct2-1  | 
 acct2-1  | received from 2: bootstrap_req
 acct0-1  | 
-acct0-1  | received from 3: bootstrap_req
-acct1-1  | 
-acct1-1  | received from 1: bootstrap_req
-acct1-1  | 
-acct1-1  | received from 4: bootstrap_req
-node2-1  | 
-node2-1  | scheduled message. prev packet id: 2_first, new packet id: aQgSZtRlRzk=
-node2-1  | computed route: 2 3 1 
-node2-1  | delay: 3s message: 2_first 3 1 message1 from node2
-node2-1  | 
-node2-1  | scheduled message. prev packet id: 2_second, new packet id: XGxn10yBbUw=
-node2-1  | computed route: 2 3 1 4 5 0 
-node2-1  | delay: 8s message: 2_second 8 0 message2 from node2
-node2-1  | 
-node2-1  | scheduled message. prev packet id: 2_third, new packet id: rQAlVpdKm4E=
-node2-1  | computed route: 2 3 1 
-node2-1  | delay: 13s message: 2_third 13 1 third message from node2 without forwarding
-node2-1  | 
-node2-1  | scheduled message. prev packet id: 2_fourth, new packet id: vX7B2NY2Xno=
-node2-1  | computed route: 2 3 4 1 
-node2-1  | delay: 24s message: 2_fourth 24 1 message4 from node2
+acct0-1  | received from 0: bootstrap_req
 node3-1  | 
-node3-1  | scheduled message. prev packet id: 3_first, new packet id: h3G-fsoAh_Q=
-node3-1  | computed route: 3 2 6 
-node3-1  | delay: 18s message: 3_first 18 6 message1 from node3
+node3-1  | scheduled send to node 6 in 18s
+node3-1  | computing routes to node 6
+node2-1  | 
+node2-1  | scheduled send to node 1 in 3s
+node2-1  | computing routes to node 1
+node2-1  | 
+node2-1  | scheduled send to node 0 in 8s
+node2-1  | computing routes to node 0
+node2-1  | 
+node2-1  | scheduled send to node 1 in 13s
+node2-1  | 
+node2-1  | scheduled send to node 1 in 24s
 acct2-1  | 
-acct2-1  | received from 2: proof bVVvGx_ZJjthOUI6vN1ZspcGyZZ2rxatxizthW4ZvG5xIW8ITd4O7zEEQH_cy8GbvylZZl2zkPnACfyc0U5mEchgEVQxLjqFFSkvZId8Lu9tu8uyYq93-ON6cH7jnz7biJcrVE7pCitf3igyzflTesrQbC1qOtWjXqdW5JL7CfCZDhTotWF1r4n2b-bvmR6QaFOy29zOHdgr_xFyINTZeC3chyPX348qAco2NvZlXslMNBEH6AW9tq4d8uNNdufWFhBOLtYZNtY=
+acct2-1  | received from 2: proof gzefoHRsIrrtCKNTl3NIN3a9TqNQDb4GVdkacDItM34MaZ9Z1YtINnKofGRU4W88kShu6YIsKNtQwM7dCJ4dYMRxcSP3AmtkObiKWy1u89PlZN0SFcCs4xPhGzprfxljZF8Y8xCQkOnzLZqi7yWbBoTNRNbUQ2f055WLuUo5Qu2eMjZtCbV7-e9LMp2y2nl0scbqNXxnYxXWTg0VrVKpynWKGe2RBiITrsAptZM0FTD5pOElSTFuI77-Qp_g-8eOgo5q3krwbvkPie3vIJN2labqWE6C-eIwMfP4Qzy5nVN5ZC3IJDuBLgH5hywqgynRN6vnQVg=
 acct2-1  | 
 acct2-1  | succesfully decrypted proof
 acct2-1  | no receipts found in proof
 acct2-1  | node2 used: 0 forwarded: 0 threshold: 16384
 acct2-1  | allowed send for 2
 node2-1  | 
-node2-1  | metrics for aQgSZtRlRzk= route length: 3 hops, payload size: 19 B, onion size: 604 B, onion/payload: 31.8
+node2-1  | metrics for 61BxHjem1a8= route length: 4 hops, payload size: 19 B, onion size: 796 B, onion/payload: 41.9
 node2-1  | 
-node2-1  | sending packet aQgSZtRlRzk=
+node2-1  | sending packet 61BxHjem1a8=
 node3-1  | 
-node3-1  | received from 2: kJ4FUFseNfIGByOlMjhex0mcQLyoq4XGf1J5t_-MoXfWnE39Rw9lt7lRlwpA0bWX6s9doV2Z-P6GQKB3pCCLAkErXYGFngtodM4o90t4VkPuplssNIwN40pLgSEFl2OBpIXsTTKbhVQ1vHzPU05CxMlxJyOR1ldipUp2_MlnmTJeSk-3ySH7aYd7Vbxzm7-4GEdmV9SEULuHvKppQohYK9XY3RyjMcFtg5kpt-QtZzXwl81VQq1qN4HIcTIuPzXjlUckA0GMPSwF_OPLr6O8r4Zdt3iDSQJUEfU3HUyEXYEDRsGKT3sHr0vgPAM6nqL6pGztrXOlXld4nGZ1HD2zFSdiubisNJi98u2Z7TQkJbBdJPJRrjskIcRGGxvhjpmreQKYpOXnr7oaPyThO3xYOV4SKA==
+node3-1  | received from 2: MGeNeIq3rylRfljEkUTc9XdgXVfMPrHOo3q00D_y_CdLmJUf4sCNbvuYzv1Q27tdp38nzSRhkNCJ9BPtKw4Py62OudwfcOUBtISfPAGm52vVwx0IT9rZLaV4TuVnyqVFXHWlC-nmy_dUH0-ynpetro_Cyw6rTGcqybMc4RSvSl6RSd6jlKAiJEoI8WluOH3_mIzETHdnTfyn6P2ht8NBnMt0p6A0QzNg6UORq9CJVnfiKYh6TvtY6S7j4C_qLkPSsmmUuSZ0U0HMdy1px5M5tOv8ijyq9e8VGc01NlqgukG7DxJof7KzeiygJBxuoTOls6jVbNXBqpPu2p3MfUAwsd1K-pTrmmx7r6NjNuYurgImLrge73m1A5_crZJiY1kRPkEiQkEBoyoYef-8IZ_7EDmHgUGUhv5jAnosv8PmMKvx7K9r61guQt97RRTFK0jf59XGjkCeLmnMG03HBP6ita9oNYLF1eSV8WckTdhhCxFN3dLfarQSkdiZQxwbWnx4RVdL6xmc3xVcUMcbg2yqfWfMvX2Ljd-NjaODOWOaAHJwe5y1HirPd4fDIxRCUtZsip2xkdweQgc_CkvT-y9yqDrgig==
 node2-1  | 
-node2-1  | received from 3: receipt o-NgOuUJMLqbPqTG3ZPNP4TtS5VMTGnzTwPsqmSroxd5Frb6jyX0j9HJmm56OYVZRmZE734Ge_aR64MLg0VwvWhx-lnb3vKob9dt_n6fBYetI_XkM6uuhzkVP_AQpT7yte0Pt7zu93nuqM1JvBBu5ptuM6KHFb7LK6Fns3b0XK6zd11qBUudWL3M5y0mRXjmAakzi7T5QOIx0iKpYEJTYOY=
-node1-1  | 
-node1-1  | received from 3: u25ySOu_JyY5hxYtI8T6fsVRuPa6BpCNRtRN9eYydQpInPxgTIx5WjnNJqfwxYbyCTJls3cuqYmJv1Mfu39BAaA1xz4OuN2nHqvTaUCIGlnsRCy8rQtqJBirxg0rMDzkRr_cLJRI2WEt5aTgMBiDfyw_WgQANgqw7vQmEzi5jod7GzA-KgNnTzUuEHS6ows1nhbqN5sI5tDf5bfvbmsH6K5gEg==
-node1-1  | 
-node1-1  | packet reached destination: aQgSZtRlRzk= message1 from node2
+node2-1  | received from 3: receipt OtNBXKlxxEX0s56u5cZF9Etjs90up8GRDlFzaWFDDBxkrvTWV9KTcE754RTwF6oH1rsq8hbGy6PzEFoEZL8CUbhiKqu7E2ZVbn90BJ-y8a7v-G27ov5JYqp6ljOf6dgeomHRH1MGp6ehZzw31FemtrCKqAZoIknHnZPz67ZjZ19E3QM-HtPtAoSdzWxuGMth2WOIuGMXgHmA6V8mJVqJLuk=
+node4-1  | 
+node4-1  | received from 3: AIvE0lMR90l5wDozERFUi5ExoY5cQjkJz39MMSWM5WaiLs_Ty0FGWq_UB4uqlLac1i4yCRt-IziIaI6WhfGBm1n_PFnGG62rY0jfLjejQ1Ja2U2hyYngTmN2EVUDPlgZqITPR_VDqIS9z9lfpAp87EthqyoVPJcanPEERHJTv_KdN2AkaKTpfU0YqqeZ1CE_aCy2Hg07tGKnVFvkifzhXgslfQXH1PVJIUj-Eq5TBU_kO93vsVDCcFQYMuORhFM4bh-JeBqj2De9cSbKb5RaaFDgWRKSm4nYuEnCVGsCIAVQNagfLnVvDu7RCals8Vfg6K5i5iZGEJKdBU-T0z8ynP_coHi9pHSRj228V0DPzybqSd9BBbdW7mcp44jEGx3QC_cy90zqbidxkIV_EljRAdQ4ng==
 node3-1  | 
-node3-1  | received from 1: receipt UedlobqKESSXvOkNMGQKr8LSuX8BNcSDVsy7ylcyM0bXNzPgkFUA-1MX_xEaQU9wH5yKKYrsdqHGnfJtC8ZUOtfUq3-9EPASBGxA9p4ITJ8BY9VQv6Iusn3Aweq_hC4r2GBxnlEQdRrFkq9Um-oJ2A56JPFoKZjE3Tjsl0ghpp8VoQpZDNmNWQLxadobqyqvtGpna82rgEJpzDvNjQ54Awo=
+node3-1  | received from 4: receipt HAFp2KwPk6q9yybtFLKM8AxwmzV8cDDRJHr7LxIBjE28-FXx2NC5RZrfntJaBUjuAD0n2sQfAHYR_msUSYIr3RhTPOy3Gc1hLthNLialypwskoGiD96xipMRZtn8FVEay_1gP0uFUdx7bAGRiIqMJ54ZW8Igu3Z-dtWaTX_TVmA2l0vvpC6RE6PlSQWmSQZ7n9BuGGDOFHQO6ymjkplNYLU=
+node1-1  | 
+node1-1  | received from 4: juqL2WGMeTY9wHgyg5eKrlW5U9hHIIGbFIW1Uj3YmCfa7nGCAK3SDBSy1ordzBuzG1wUUwvb9LMcY6EizNXopPn_-fyZy9cUYt0yQHi0Uaf4yToibwYro6kVBEFIRWkzz0a6YdLZkzAGLVMwmfTVxpyHUNE9HHOXe47LozhYZERaV8cNhpmTeT8XlKYCJdB6dB5ifwOY37FLFUZYLcjGSNx94g==
+node1-1  | 
+node1-1  | packet reached destination: 61BxHjem1a8= message1 from node2
+node4-1  | 
+node4-1  | received from 1: receipt -s6LC24fJNMQKU6vo8UquTkcp0oEO-LuQszYRgQSXz1bXx52ak7uHgniY3SoAgC3BgurGLtu-g6heEwTGQQhS30DRdnJa0xOX5Ru9iCvZDjqYc2nQlJ6BV-I3DCSI9nNb8xeMOL99bOX9Y0UYJvb0sQQlJ40-xXonpPJi7Algkp-j94sHX5O2oULGcOsTI-N1qjx_U2H2qopUbw6E9PhIYM=
 acct2-1  | 
-acct2-1  | received from 2: proof QC2rha44_bn5bP_pMZRaj18D6O_dFgpQ2SsH7NEMWlGI2UepAYDGrQF2g51hG9BHdUP2WMlCmL0DRSKEe8EM3S2JeYhITEageMu0kNcwipue-qEn60Te_QPfM0g2JKQW3O49qAKksaF_bCNP7we5iqtXcMsfgEVn4TKUPtlHuVkGXWEa1m_XH9kgOep9rgfeOXdLVjIwjYJhq4aSx2GDHheX8FaMiu6tBYCkr98-iOpayh6AE1kHmtl0eHIgwk4E36Bbba8YTlOEZPXIkHjIDpoP1K8eFPnvOLioQVaIzQFB87J05OUTo3sYQYI5FnzxFQSKjtcj69rbtfm7mgbCfD63Pg449Q8qR81yMmofxlL5U7tzModYzoKlnPKtjMvtZiM1Zu6C1mQfM9EJbVEO2JJNPuLFOZpEpd8jLdyAi3c_qV4MtaRkA0af0HMMI5e4yUmcrylVBWGpkeWQVVljnPIWoPNyZnbP_7eZUB-D8K81RZGwCapGj5DyA36E7VwxCaFZqhbZiGrv7HGS4_ptT-7vc7W-rADwKc8nUZHXdz9Vkcmdmaacc6jR1A9gojRtKhA4iUvcNRtfVeAPm0CzPKGtS4HmqQ==
+acct2-1  | received from 2: proof 34d3AM6XGEN3JRTGzZbfjWRwYUhHedDIcnuI285PJSQEOp5VZuLos__AQBehuqutw_Ykiqyblse1ZUPeh7jHQ9K7bbteEe5jSjL_d6u8zRviaFKS64Ht4lvEqObn7dp-g-gQ5YcfQj8omugE8AzwLVt1CRHTDRTfgqixMyGYn9MQ0iQg2nXsEDyqJgTJJVqyzyYEToJG66K_2b-Gs95NfJB76kyBkEPWZgp48obRaAetoH6aTfsQ8VjCiQUnl9nN1nFBLRvEr-E1dOB_5W8qEfm67CrNrSsI-UWt2ESNnZWmzi8q3rc2qm-YfT8oYCTzw4_OBTm77sSiQia-BQk20NZkCrB4qf8n4u8ZDNlKIMqULWOGmJW69DDAS7RfvJbqAc04KUAbWt8_wejiv9-qanQ0PljRpWgtOrytyzjd5w==
 acct2-1  | 
 acct2-1  | succesfully decrypted proof
-acct2-1  | proof receipt  aQgSZtRlRzk= 3 2 412 YosODtWe06_K2tGKcAb7hZB7eoLeGcecMiOzzHkBeb0jtImynse1ip-Z08HTRU5nitKn-6wIaZRWaSBizPafCA==;
+acct2-1  | proof receipt  61BxHjem1a8= 3 2 604 6ZDxNAEz7f5MC7l1d9stg967T9AH4wxliLvLQOj6VboCIegsbqajzQoHspwZZyPcTJs888H5pbUnroIlXj_uAg==;
 acct2-1  | node2 used: 8192 forwarded: 0 threshold: 16384
 acct2-1  | allowed send for 2
 node2-1  | 
-node2-1  | metrics for XGxn10yBbUw= route length: 6 hops, payload size: 19 B, onion size: 1180 B, onion/payload: 62.1
+node2-1  | metrics for GN1gP8Yv1Bo= route length: 3 hops, payload size: 19 B, onion size: 604 B, onion/payload: 31.8
 node2-1  | 
-node2-1  | sending packet XGxn10yBbUw=
-node3-1  | 
-node3-1  | received from 2: Q1ZGJ1TV_m7nu6_Ixpbl96GcokoPzq1Hs8JTfQQhwQgKGSbt1E3lE-7jW5ka2zf3eScsxt-W0Wu5TJslqA-2rE6do0rsUFQMAON2pWdapiRABU0_eaV22G4P0lhLERGceeIkIjRJTTBzkp9w8owbXtRUPUa3--MsPCDAWvJesQNpJYgnIRmnu0W-w3MhqStAlOi5hAJ06SKQIvEwfLjxIQzMauzyCbVLxAdUlS6gaDoD0UfXPfx_w8ZU6QQ07T9zNiqq-ym682VZu5ZcgvoJiv8UJUaC10dQ9KCMgs4xmge0rL6OqUsnz-ulRC0ReLP8Cc3SHidli_xBcktz99quXq4a5h2fB6rHjjDzibXyx5als3X6a9K1LsQrud7iDb29yC-zZPp5030GQdX-O5I1OIrQ7gc0Z4oNymd91dP5lB4B1VYsgSKnJ8mLLAWGN2_d1rdih5zeCA8N5FG2jXRGpz6KhQYM_dn5151MeBj2EEAKSRXEtQm-V8ER7oEd4bP7lQmiEqipTBdZNJRyFGgth2Pi36NBdZv48YdzUNQZbDKn67lYlez0nNdNQE79W-z-MtUTJDId1WgfOj-ercaJWXSIGn4_fvhlxHF_aQkaaQ3uAofjHNBCRr_BOBZQlDLMSDKCkM6DZw1iQyj01YvHgR-n85RL17YEPSw_-aW59W7t-18rbHQyb_Sbku6EskfCE1WFWIsgUkHY0kdxKyKF9lV9EAEGwSzhqiUNRHmrVs_Y6RqXGGcb1bQA49YABm7scyO0LW0Fyr2XGosaGMjWalQfr4iS-bGxk7VxNz-1WMHegpLpnpZ1hNwbIHdK_xthSQ-nCDWQk0yagWqrU7I4B8ETL0t7lav5Qo8ycqeBeJhabwvmVcYBPB0Qogd8dHOTj0O7PRtPvZbxFybXFfuHgAuBaCM1LnRyGZ3aK-OMOXgDsl_xXc-GohQ8WcUwHWVhh2wY1lOEW5e8W5PuRsm0Ys5qgA==
+node2-1  | sending packet GN1gP8Yv1Bo=
+node5-1  | 
+node5-1  | received from 2: LFLzSbj0bESYI9_w7YCGAeFTMgO37GpKeEeZJ3Dw6TCG2ZkwG7HTELql6HiSNG6LILE89o1cVvSxnI2y0E0gWL3UnFxv26wgpXGih4yENP4ISMgtmFT9u5UfhcmmCwopPEEnMeNHqmMXrPqxFbOjIU13YnPSCfdr3P0rnGhMgqvybOmvmTaNP2hjclRXlPrtVU5yEoQVl6wBtJe4t_UhkW8Ms-vchFK831gv2NrJj-IXafji3KAbXK80T77vaKw3s4GyG9-hpy8UnFRsqhRK3QihjSGlhDdEKtoYjukF8MYABle9iwrJ2jIT1k5adDJTty-6in3dhewgpR2gxtTLhVjJrYJX0bTAmLi9unXwvcyu6uX6ZM-r2AibfJWyHcbtsPadB1o8IB24M_Ft1p2pzq44Sg==
 node2-1  | 
-node2-1  | received from 3: receipt 2FKDkWB5wl40z7OWLYaOi4zmzeyXt0dSnxay9rw6CgR4m9qGucMx9KgG-lLQORE0GdCSIh8WQmPi4k2KxY38KuYsKu9b2OuPR9MQ-dttgLY3kIMoNPAhUmerI5PBhu-LPbSYOxsS2_SLL4TgMWV1kC_sFSFPUdgPtkwb2MeKLO9CL65y4AstJNFmf6n4-OGlVGXhyIfyE4hU7djnRCSYLXI=
-node1-1  | 
-node1-1  | received from 3: YOoAmzV3faW1Li7Th9g1XOFa3yEbjjFOZ49w4LydvnQPgLpWuXvorYvskkHdvRcDHO2D6v4pW3VIsxr3hsJKO6YweA4YLiB-FObQ4ID4yEBXCWJj-kFLojSqPX6S48VHXaO1ZYOJucTnleHC-eol6E8m7hZLxal24dX6kMc0ZJ4Feedbk8gNjaiv3T4omB6p39IXcmgKSXp_XoUUewt7tLeM7gtXXsM_v6rFXolISdUvMgpW_zmkoKlhdK5FZOLzogFusal9VFe4ShowklYdPUbT0w-EDZiVTGZuCRs-TWhY2e_nDT5pKooWCYX6GJLUe_MmjzTsS_-mrFX-AgPi8pnBwE6JXQj-J2r4WsxxJzn24jifkS1xsyacIRw_y8ZTxR4QEowO2nFOEIMVwtBpb6Kulli7XvGC_scPmFzwLXaZdEKJy8PxU2_Gqw1GS_j2jb17tpspEqwP2RxUAm89Z0w8NB8nsQqjF9A49c2LAx7rlhzu12XLt7xnFxQCsie8kvvos3WFbjS1DohT1FzuzsO7IYtFoCyyy6byFGAWUcBOOFzdeHqVZU8q2AAFAMqhKSeQpExsupX9hLVm0XRB8FjaezjvYGQIutshL9gQatPKG7O5_PhSMNUnbzMvnnNMUfJwZBxvP-QjWKC5Q_E5LuRtDRZdvb-nfrmKYwUs099oX4GYfigveWsvncR4iwHqcqJCkI-RTS0tM3i-LSoOtlG1aUQ4JysT3qyG52MhUqUlDCsj-CI6fAr3UallV1arnFHvM2kSQGV3n0zdj_YkrrGDnw==
-node3-1  | 
-node3-1  | received from 1: receipt C5Hv18O7FNbNpMYn6VHNwsVfirF8qjT3Z-krSTGPqkcn-CG3mK8edbxS748SWLU03qefO-pOhgGCW-Cc_-1jsGfQPPrZr6huGp1UisNM4PjnxZcoT8WSrDGZcGBkmk-jGvkFGanNCFjxyS5QIuBVj7bNZGWZYviIXxRlrXULf-WxJzDIOvFVNgYCnzzaT19MmKbGW_AG_IHayD6iNpisutc=
-node4-1  | 
-node4-1  | received from 1: RFg4H3lc7Iqrf1HNmf3lbS4TvONMEGoJdBnQLLmFJgn-PG5QXtnqVm4U5M8bBUyFL5zeCjwuBH0corui_fV6aoyTL5K356-MWgf4XDa1wQx2pR8XL52eiSgldrUKbCi_fmONWXeEeaG0QY6YKWYyotNjwZa2yjvunGGWoWSn_tA8RrmN-8VQiMiin6jyqyxvJ3O4FRPidDU0YnPrHAZiqryWav5BpV4u5VdJCqM6Dolxbb0nHw_d5mDI7AEzm-wjA5gbLS4UmiGKvtCPQm3_-TDp2QvzrhYcrSsub4icRJRWz-kpul3fUJPcyYUSk2dd8d2RH_AfNjYA8HQZOVi_HEloth6OKucitNs538NLcu2i0GHzKiXjP4VEf67BMtVoctjcCLGTQhSPL0QQa9-HRyULJwuj6Ijws6Qm-wYpgOMkoCcQMHgWcot13gdEMdX_BeAvTjBlvbcEI6ivrmhhHZhT4O5NtF-gvfIZMszXPUKVY9A-_7Ua9COWSRr0S0sLWEDWxi1Y9OgVPO_6ePpDjYWF3wMoyHu-TkyGKYWw_h8pzALnWUllyZgXOMgbzjg72MgRVJKHi6nMY0_YGmq3EVd32Q==
-node1-1  | 
-node1-1  | received from 4: receipt JfkKgfSof8B7Aq_WkAYL7NBAPZPm3B7GO6al5hafoyAnom0xHbmXTFyr0KBlXUFWdPkKAPCUdfCybGc_ZW5rJ2aindjHy0oewcHTxGMAcPyB-qe9uwECpvzEBxyUpbU4MqiGNjRJi5ERI-cyqXL8NK9xkzogt_iAmiWpaspjXAA0Xin4ab1Dm5SS0Dz8lhPgt3cEg1ZPh2uqnxT8OLUgspo=
-node5-1  | 
-node5-1  | received from 4: uHwtz3-0qOJrm2cLFfK4aoOvbVuITzNQhNn8r-mgvngPJXGqm-GTtiQ7FdppyuisCZur96dKC68SOM5N2jkrBa9W4mPd9Bt875VXMo3BtMHQXAx1tvUaGnAzPGldpIb7z4OoxLJj4we9K8o-BrD8Rid9TAMbZ62Cv4O9iKnM-ynNgb4TmeaTaM9BISPPZ5rN7eyrJiKaNZ7YoT4Pz3jSjkhlHKEYeTfHx8iQLmzInZO2NxGbuW_12raUz0cOgiEFWCS8veaWoUvVigYPUeegK454v2R9PGOZjzY1t2lL5rti_NEY9selSWRf4xgvrZ2rxsiCKSDdJqO1o5HMj9XsS2kx8XyOBnxZShHC9q0xDTzm0GIuAfzFlvZ6XASnmHMjSvWUoWVJfPSO23Bd3uh6DZRslw==
-node4-1  | 
-node4-1  | received from 5: receipt CzfPjj0XxCX8EDkjmoJOjqf89ufoU_O8R0mXL9Rvh11o1e7_4GCAdIPGOPlvcBDsbhhwp6EYlyafcjRP3OJ5lwIGKwwu-Qwob_g9ZcXskjUFSrEduViduwv2Y6HnS38PjRw7qmY-85dJ30qJDcxREaZXLnJbtN6CBNFZyMi8ingEhhEQyStCF1wqfHmDkHd_-8G1FQYnv6HweyNL6TbPaPc=
+node2-1  | received from 5: receipt TyOp0fxgPUGaLydQiXAMRQHp8AqOlTHfXoTiGFGciQxgbbkSe0GQXeqw1dU9WLvMOm1HKQJeKn7zXEWzqclLkZV9WEtNHFX4eQkAanYdiWw8bMz0McssEzT5xDnoa5RXft4h59-nGDUNZGyXRaWK2umrYltox88P4grG8nXI4jxACpPSMJAMFSRCJCWsIFfyv-Cn4vA3P_iTfCJ3048QDHU=
 node0-1  | 
-node0-1  | received from 5: Ve3KlW7mAKI4z9p1iSnzWEvnib1V1nf8L6W-wjftJz6NcJY8nme7m9THmF_Wz0-Pzb_OvdH9XLSgS3pYzDuPCMNsr9Iium7fSRoj98I5U-33upSvzlf1R5pHGSt8VB4YKIezzvU8MVm5fd-JokqmUIoJ-CJGw--1zeZZt5ijUdIOw9Lo_B7_Z3rjucGlX2WlB-urGy0Unv_tADGjUat65xoGJQ==
+node0-1  | received from 5: upSYrOOY1DNyIQ57fnbHsVutlZXSMzLFgxOcSfQ5dDvoeFWP1KenNDGtaZ0G5VxEBhZJTnQbBfh3dNJmDZDcURrb0VffQDloNIy4FuzdHU_Qi4o6js76ro56k7S-vhpKzpHfDqTJziiuP2-JZTnBc9Jn1VmxeOuPWltaxAlauisjbFcwTUm89p1X1YVg3Zbj-JwPzszjyqOF_A9NMuJ80--89Q==
 node0-1  | 
-node0-1  | packet reached destination: XGxn10yBbUw= message2 from node2
+node0-1  | packet reached destination: GN1gP8Yv1Bo= message2 from node2
 node5-1  | 
-node5-1  | received from 0: receipt 4F-850WFzeMAn_PxT-jQtXQVDwVgYJxvSzQW2xdPembnWf9Hek4v-dTRc1sw9R9KoCB0jIe4ubzQkrPVMc_6DExfBaLnyjwKwfseWNCCBJJZVlLdCYh0yJhv4Ee2StbRaNJmFbgO1i5PU-zgZlWcNUl2PPOOdrDKYACsaxwJGz8Dbnc6D-ooR8N7rRtNRgT7QuwV6kJnGw1I1x93dJw4VVM=
+node5-1  | received from 0: receipt E3K1_0oxORip7pBdkXV-WyYsG8qetwfFJuLflUvevT2f43899amIAdVrE5d_dasn1dAI54Xswyj3_ARxcrBZ-XIAZ8Kj61e-jJvc73JyeVnkPzEb_enKG-53n_O73g4CIoUnVw00-lmEyftvAczAqkmKokz3Krn9fH0hWZiW0PgrroCJGSo3vEk1jSTNowc9Ju-Tc3QVBevsvhXfkiQ9UW0=
 acct2-1  | 
-acct2-1  | received from 2: proof gvvbHg0N6ic9aS8qqR0K2AcyZIHokijxmpnZi_XWixZPzNiyFlefR8oIjqp1oLaIrpJx8C0ssTpgK4b7vXm3cI7J3vVbN_0mY4ljmh6UmwGQa_9g2PbCUAw619lzz07LeD4jNRqklDnS7QpJK8xfd91fwqKy5MW0M_N7bmBjVRClevdxxgumcTn7_qF4_40JsZDxbOUUU7Zdqx9Puw9FUY6ShcLTMhF6jy9O6KtFkYJ8krmF-71-z0iZekR8MnjyhwEXhEZ43BXfLqQq6Y-9RslBHPWW8oy7wcZBbCztY6HBgkNOq_ouro32XbziP9GwJeCMquexGKkNmYFGVYnSG63I3UZkO4owvhV9WOQ8na8RVAjj-Eb7kaJwnFjT0PRgI1KE9Fn4qSVnrqZmQrxeYAHX0p3WTWwfNoherXITug==
+acct2-1  | received from 2: proof s1rnKf5YPRlARmlr8AAPDxjUqKmKvSZhnxIZRn3PbXCA1xGuXJLUt_z8cw3jjv9S9Lggca7VOmmqBe_cWH3asPuSJB3W2PCtV5c2pI9wIIb60mDYwOgr7LLZxcvJBMJIQ5mC8vNwMiB0CcyEFUt6Vwa_m31KVc2bxY5DarXL85PbdOoYmoekngaLpLO7I86-P-FG_3nj3WcqvgVtD15xaPfPbPVY3eUu754vDlJ-tlU4b86XgOK1xjF3_03PYbtuXqOWWTbQ7KzI6DMoE2Ec7VaqbtylHAXR-g4xbyzibvkas_FZEXw7mCryM8vLPzus1u_sp5DcKbT43hLmvnC14sjs0pixl0HU-Vh6haQviw6tbR8XRVNAWhzRoLlabQ7G4tob1llg3JYHCWXAwQXTl8OahiVtnh_C4BVNwDoslyZKMy0XFtHpiNaTm_Rp2bh8R3671RtLaKPolqUEf3NwSQHaj5JYMpxvuq_6GQ==
 acct2-1  | 
 acct2-1  | succesfully decrypted proof
-acct2-1  | proof receipt  XGxn10yBbUw= 3 2 988 G2HdS5hKbKrkM-UeX6Fx6HwUQ3CauJJerdWDbd_Hq1HnAgPj62-t7Lh3qrjaYL3XMcy3XnpJ-Gb-ZHldRBT5BA==;
+acct2-1  | proof receipt  GN1gP8Yv1Bo= 5 2 412 -nB1UlbqW47MOec9A36psvbTDPM_eVh9wNBn9sDpmBvlhkuHPi4QsITCBmjs6popddlT9st2VpXyyhpk8OajAw==;
 acct2-1  | node2 used: 16384 forwarded: 0 threshold: 16384
 acct2-1  | denied send for 2
 node2-1  | 
-node2-1  | send was denied for packet rQAlVpdKm4E=
+node2-1  | send was denied for packet jERl_87Cxbg=
 acct0-1  | 
-acct0-1  | received from 3: proof _mLNyHAAgFIBNSIn7zKDO1MiuvQ4PqKUjXonPSJQfXoWsX9uEJn3D5B_Ckct-Gl3pmOQT921GhSc77UsTBxokvHSQmv5vJ_xw9xE449Q_Lu86T_o4LQlAa3rzruecM70QDYMJpCEJGQqUYfX-kNzsBgub80Gru_PXAdJOduu2vrtSFU7BPbBR2X-6P9deHV_5mfzWMpnaYOUS52NWEfk21OyLtQ-5gmrLKyHmae5GZssFAVpiZCowv81AAJNzA4JpRQOxswc8ruo4rwN0T0lwYeskcjXcfO4FGRCOikQqo4U1hqT20hDqcJfFAW87t9MumYrnsCClq1XX0um1O5B_ziYsFkSJz-fVisrZaTuZGsrXtk6pkE6xe-EkmSx-Ber8NMy3EVKzlSzAA8DAa3_SwvsFLfFvWJW_JbjP39297u2j4jpUefo1OVdH7q2XwQtHCihLo1oPns_cZjp-gHNXyGpMNLFdWL8i1Yn6qbrx381tJ3q6Nf1fxseX6gzGtm_A255WDTDC0YPM6mvaLj9EHwIMfn6QqQGJb-zAperGLPb_FopqxNtHcZT7OWk_dpzDPcpS3Oq
+acct0-1  | received from 3: proof 4KX5ySGSURyNP7W2Sud2o2ccFhasEe_6RgmPQbzMchhvBkW2fT7YYAI0_lc0mniqtqA_NFBaeCSXigYfoGpx8FCyZuV9vHNMVbPA2k8NVPm3Oq0jG9JHaxmDkzqd68U72bztqGzsPWg_UsQPW-uhyqd7RloKic1mlSgpbvccdkEj9I2FOJL1Y5wN95m45eiAAVdu0WtmF9ukfKXU1Rtju0CqAzNRtkBDQVpNTI43AfXHc1SunrcCg7AUm5T-Sw6nlLkJ7knX1itQJXCg8ceYCLzfSaaFQpRstgQiyHBp663D3yWE4lDBLECEKCmRSrgPIk25mY1noVf5royFZjcoIr7YGw_fUvYzRCu7jdempwptlcRUe6tPyR4wSgan-PHd0FH7eHwbcauI8GQg0wrqrFgd2YQ5rrk58_ZDlFciNg==
 acct0-1  | 
 acct0-1  | succesfully decrypted proof
-acct0-1  | proof receipt  XGxn10yBbUw= 1 3 796 9JuLv8Vpptsc9pf0X7WuCYqjlh1hSwrGMPLa0PxNG130vSL3fpWONYCexWhT8xTQutHzlwzvuM9inoK8GCsgBg==;receipt  aQgSZtRlRzk= 1 3 220 bkD0Xw1z9IBo5BA_5ekYfCAQtde9aCs8lZbi3WVGvyb95yPAjddaXph5yK7rybRQrYd0-1D-M-qaDuRzW2akAA==;
-acct0-1  | node3 used: 0 forwarded: 1016 threshold: 18416
+acct0-1  | proof receipt  61BxHjem1a8= 4 3 412 HiMPwYXokOtHxYSDbKxV6kr68FR8WlAoN2aNOJMf0i_2VxKUecC6YOacBirZ8L439Op-ZnqL2wakandQtjsFDA==;
+acct0-1  | node3 used: 0 forwarded: 412 threshold: 17208
 acct0-1  | allowed send for 3
 node3-1  | 
-node3-1  | metrics for h3G-fsoAh_Q= route length: 3 hops, payload size: 19 B, onion size: 604 B, onion/payload: 31.8
+node3-1  | metrics for vRLiv24lQeU= route length: 3 hops, payload size: 19 B, onion size: 604 B, onion/payload: 31.8
 node3-1  | 
-node3-1  | sending packet h3G-fsoAh_Q=
+node3-1  | sending packet vRLiv24lQeU=
 node2-1  | 
-node2-1  | received from 3: 10E3Au3J4x8M-eNEqiqE_06IobcahptPnDbq8UWfWzLLWMg92NqnBMlGQp9KfHdHO2X_5ioXSmUaUZVKhh8G_PdLLOzVS01kpUHyPbTNxI5c9OKZ5rSgRDl27lw7ATs-wMkkPL-L_xW5_TM_4F4P8SEL2glkI_ZpUgK3cn27dt5kJx028tH-2k-xCmlCGRaWVWNbyJqHRdo6KXF2od_33L-6UmQ4x_xIqnGBm8Qi89O5Pr59rsPPARPNR0mrvPxm_aFip9wGl244qxETC-h0IqnEzGY06-MGsLqnLa2oXZtf-XEzxhz7jnl6zKIRZUJA9wFqBfVC4ZCoxDCXv9jnAUWl9KVGy7BidoS7qCII1C4AL9_7jcbxTKpLuVy6lV4Jr1WIfX6dalIWRhOFQVtfMD-tzw==
+node2-1  | received from 3: geH9rJHXr06C9D3VvVoU58xriqJ68mVBfXml76wsYxEAD9lsxz-tXfiHRvVq3UeaU9Gcq3NRl_86cBqTsm4tjcR_cMYOwOz89308pD0I69We1pTYRPT7LCttiMycd3R8hfB6-_xxdg3_uuPlVwa5dCQ2p4KczJ_qGj0EwHS9fCPdolQBCvJ2E_5ZSyr5g2GtA1H6hcieTWQv4FIB6AR9WdrWMWUDTPn-ThLCZAMt44ApE4NetbBRyFDeqYxuCJe9pX2A4OmANIhSdiWcBg3HKnpXZebVwGc9XwEvV3sxO0d5--4e0FNnm1UfFmA6cNy-cKlCgvp9vSsetJrPksS79TUKjzEzfk1xoStOF6RCDCMW2dFyqDwyNuyS4sLJbinCMoprRB2gjDLGs_cKvtjutaQYsw==
 node3-1  | 
-node3-1  | received from 2: receipt R0g16PqaBH9ubsI8JpgTAuIbpdvFalbXnJUakSOj7Hu0gS2kPm-47syLG49OyQBW34Lj1AD-mfmL2xyFA_L-3mkiPnBVs27GQbwTZAxdTfTRwjNkO9mo6hXhdWW8pN6h787v3ZwiIk7W_mZpuFF4r654hBRQoPnVc8HMHDegWUeCSSuENjXhaFK6v9UZ7IIkNMrFH_w5B1NGssEIXBr6uXA=
+node3-1  | received from 2: receipt aiRJXuUt5VmeyM1PdKCLYkpkLjCJIE8t8s--DspNmjPJP_B4w3HHiaSGoxhzW05iTKETSUDfeiwdrK4pxv-lDy5hQlmt96A1F8tFywmVo7mxTdrXEoGMlDRDNiSo4i60XHTevPYtR3r-BA1vhME3VP9XaXBKagpOkanhgzN22loeFFDAmo7LqNI3-KPxk7QacpbD0qPmy55GDz4AqYE4DmE=
 node6-1  | 
-node6-1  | received from 2: c_Vnx_VB0EK4IMhliL7PiLpiHxDSOgZe-lcN1u_2pxBx5BOFf_YsY5xuYWumGLCPnU1IlTDqrOhmoiuNP4rq2yCio9pDVH6R7Hc6jR8cf9cG_UgtUN8FGXeoI3Di5dpPmNGTLdgzDD8LgMBwkdn8ML8bP9bV1LJKwBeeR-ZgdRymJeHD79ahG8-6QF34wbFsNMFUcOUXm9Ph-iAQqSGbZ80j5w==
+node6-1  | received from 2: bBb4vM2Q31VC1czyZMq1mHThxJYD-hpHoXXEyRCAjxnRLKFJC10cHrNnuqjkF1aUbehMjciKo-dS3SC3s_mwZSiroiewxQhsLWrOaUpFbUQ0TVxJTKx8kHe0Xq0zQM-M0zUKrkokVLwH229tET0i_kZ3TB_3YbiUgd29s2Sa9SdCytswuJBBBjiINmfcTv0Uh9aUNp7afLboiRVva8eWXmaitw==
 node6-1  | 
-node6-1  | packet reached destination: h3G-fsoAh_Q= message1 from node3
+node6-1  | packet reached destination: vRLiv24lQeU= message1 from node3
 node2-1  | 
-node2-1  | received from 6: receipt M_Ytzi8zCHsxbaOsm03gzQo63eoHN-zu_hGPoMq92ia6ZO0fbdwUaPyJ9boMacwem5kjeH6UJbwcPRjFN2q8lko6b9kix9IU4B-sVAipsz6zfZTd25_CWE-48GcWysdljHQTSGf0SmHtSPIYU4I3R-3vPhhA9q2M0Doc_8VP-MvXMwGQmxoMpqkO0iXHzY-MJ343Rn9L1kL3iwM9cpUA8mU=
+node2-1  | received from 6: receipt HcwjkVyeVgokv_xyieB__BqRMIWN6tYiVOUH_n0m13jaGAnH-aV-E3zjL2ybltrx644PdYaN1c56qXl23487e6_Ig6hq9ikV6X7XUEC0aF5dLLYytmeD0iWg1NzerOtdAa2gJ9TaSkKaHM5XqR_fqz2_5h8yMS17CJHsTj1si7rneZtfH5ZlahhKVuQSCiCNGRV3v6uRI5-a3b1g3fsjHaM=
 acct2-1  | 
-acct2-1  | received from 2: proof AnlfW8we__l5Q-watZg-gckgWoTmul-apSH0NpKbP2A_xvSUks9jF_hPz79fR5Ovu_720X8Y7v6q9g-5Hy56Enf10wisOkGIwqijP7f-rfKqDgjoZ4YHJ5DmWKixLek9gwj00ZtIHgdhde71J0mWr411rkxUc1G6zS1VYmQgcSSwKn4HpCSyTFCuWMi0MDyocjLVBIEUAmi6uXthm9llglDjG_7KIkhDeL8nBwwaZGus_mRwPsvILi2wCQdAn9DUa6Rx9IkRlA5uDL7GAKhMQOIee9TP2ndifMktN9lbJ1MU0FbSbpNfRFJOA7jakHivofiwwqE7dkFI4hFBvI7BO_LdOZlaZZIag4Pl2gz9PCgrMrmxwKNTZd0xboZw8knYvR-gz46mFk9WL4M65aPyMHaTpPHXzabFS6gzVLu2U6u0_B4AjFghpNpbbf04P_WpOnQ5Xqt5xWvDB5Yjf4QTxJFV9e82NuXur4Z3YQ==
+acct2-1  | received from 2: proof FowX1RQYM6icYB14-XE2TxPaAymlctbymkuhMg9GulYyHUjkUM_auRIvtxnFptL18vhH1vL5-eiSJ5iiM0LJp1PBXW6Zh9jIAwLwUFnlZgzGNoeZ6levnEGWj_kUz3b0f35UvhTwarcRWtZ0V-XJCCGUELhlHI_xygR-UXxCVGO2o9GiNanUDyFxDtEatdaPcrh2bafk5m06S3Lwaf0FYKblvgd9t9xKduv09QHt5154kTBB4t2W2PtA4Xs6k7Gze9MVoN77RI9QxvcsKGNECi8p4EPIQNFkUzFEBaPLWWvaHkagIqYDYq3TvzFt90-lzszI5TeLXSzNgcNZyortDQzWlWHDEuVaab04239liOpAk4Jj-0K8DYJG3lNzsExLO0RAtPoyVgG3IrCtNZfvmKxhCFVTTT47Dy5z_rv5Fw==
 acct2-1  | 
 acct2-1  | succesfully decrypted proof
-acct2-1  | proof receipt  h3G-fsoAh_Q= 6 2 220 q_TCxqW8xdNa8UtOXil5P7fuOMf5nB7kU-kEAZm7FggecLAE08P6ulXa-zUXskwqcLPQhLqNuPM9hDOdaBkSCw==;
+acct2-1  | proof receipt  vRLiv24lQeU= 6 2 220 J-sf8YFMd_OuIlfvM_Z6b6PxXkoIhy_43MSmf1fpQP9K44vg4lXpkYEvpNcLwnMdrdss5cqk-RFMzqxYLmTgBQ==;
 acct2-1  | node2 used: 16384 forwarded: 220 threshold: 16824
 acct2-1  | allowed send for 2
 node2-1  | 
-node2-1  | metrics for vX7B2NY2Xno= route length: 4 hops, payload size: 19 B, onion size: 796 B, onion/payload: 41.9
+node2-1  | metrics for yQ_IuiyHWZw= route length: 3 hops, payload size: 19 B, onion size: 604 B, onion/payload: 31.8
 node2-1  | 
-node2-1  | sending packet vX7B2NY2Xno=
+node2-1  | sending packet yQ_IuiyHWZw=
 node3-1  | 
-node3-1  | received from 2: HVd__85RkrZ4xvk4aICv93V91UH0knV3mdiiJ46oVmg6LpLf4WkWzigHHP-UK39LwrGsXAdSw1l64VMIy27bRE3ZQS8by8-AzskUOYbG8gq-NVtiGomHHePhh4CeGNyj_-jjluvzm8p9NHUSiHJqucpVAcqGnkxkflzKE3_w2L77YidvEVWlJpeM0JEZG9ZkpGk8qSaFQfXA8BqW9DcmgDwphw9WwD2oqrLa3cmNl43NjwZkswSJncnBqSS3hUXKf_WxnwQXfv5WvvBrSY_hOZjFKIkSRNmI9Pbv8SIrEETFmI2_a5gK9_iQATM5LaYVlMRGIcImQONhwXpIx3SgEOY0IrCJtM5HOumxbCmIrZD_n3XmkGCSng6oY26NyzKhxww4UXMDD-DSLUhPIc2aS1hLqLOAsg1r1Y9eRQ3Ev0BaR5TGO_5l5awPwrNGPAd87UZbft5ZLN-XuD7G0ml6CvPcT_pMUZ2MQK-UYrmPGQI742EQfqCOxaow6lconN6xg4a2z8q4VQE7Gjnxjr-bal2PZ2lqP9bgWPDBwCMBCeUxcTfDPhVSRWtMUrL6XfNpYHOpoEG3-nIqYmEejCgLG3SiXA==
+node3-1  | received from 2: Mx0igMJJ3n2d9JdmJnpmJ2l3-_Uh-0VryKAGkFeYs0D-MLqd1QaK3DEBI_viDgbR4xCboFqEzKCQ0UXIwduB3NbmBeH_dgwqNnYmkEN0gZU0t4eKT6tw612tqtlji-QR362_AYsN0iZ4iTEOQd-XQGaRCUeN3fgrV7Ahr_5RyiveeuiC7qBeceBYfHJ5DVO6ZUKPwJfC3f4mb-5ea87n8CiPYkuJx3CUWWe4f3CPUrVAoVhmcrlwGJotJmNbbC03sJUbWTyggJ6LmVzun_DHuobv13t3diLKwEa-eU7FecLNScthepuU-FW_FLQKTUUa6mzobVDS8JKWk_YIwQDw2BTXBMd_XK2kf7d_uiirH5K2dlKqb_aytOSV2pqmwYLi1rK1rWHP-WLak1woUMGGfdmE0Q==
 node2-1  | 
-node2-1  | received from 3: receipt -dc6Zf34O8XQoZGY2ZKjUdDbyv3dgStRm3HcVyuAQDEOUk4hkHXkRj703ZJj31vgAx6Mtwy5GG0lAN5aXqLbbw0yCRzHFKPYrvlLsNMpj36lR2ZaXO98-Qss6kgypgNrxwDnybYm3z5dcf2RitNmXkPMk9_2stwVvL5px-cObZGCvVYOcLyxlEP57f4WC-kOKy7DhrWYGyTJy2OESrsyXbk=
-node4-1  | 
-node4-1  | received from 3: EQBxZfTWNjbIiM8m_9bcxmaPOhqKkyAym0Y11RnbeXAsbo9KQbnYVx0v8y3WDVjG8nBaVdL78Ia8o9Hce9eh0OqVY4O-MfoqNbYqWIcP4cxt0yMWTTbdIxyniu9Bo1zHeTAiqKPiZOpFjAeSLofeMNABk1jqIAZ3dBPaXKP9615CUAz0cqa7k4na_PPqnmYFlGO9MvPVgmsMxDjbIe61gX0hn-NArKtUivRX_NvpuGuYn981r6_r7X9LkoaA-dhqMO_wMUBqAb6FcNGfv1VWmmzvPgxNGoOGfFdAD-sIYD2h4Eb6o5MquA6iZ05oPyJhew2L121V_hYF3_bK5EhzPq-zgfGSeyPdEaURbu8JtlevVl5J_KRZhWbriWgenUniNNsURhnAlj2GxnptoJ_0TBqk1Q==
+node2-1  | received from 3: receipt 15qBhysv_hx4QZOXIycRBjayS0NGuYlF5-a6KQQcjSbJZMWy3A7fcgm7wtRj70AED5SUH9RvUBG-d4NPaCprLbmTXLi2IA6JIr70iUwoDL7FPUepr43ca55tYf1CtYIHrmPyCVpzypbP78dLVe5mo2ctKrGUBSHBP4VtkPi4Z7J2utWAzYX2AmzIOSjmmW4XBixVoEu4qtbyRJDJRHP3VAU=
+node1-1  | 
+node1-1  | received from 3: FLZUm3kRjZLmWiE6SbIrR3LPTVkmoYHAJIEqoB3Z3UeQSgF_sGHmhl81fPck3He2dyFkMk6rc5OImTyuVLzTkF2y5pkT7xMXVlP53h6voaSMqgUqo87IOAcB2wIPdatXAdPrBHbR5hKeCymU1eLbCtRVE26YBPvxym-_8eDQzP-ll1dam9ULnIeLGcERKbcX361raDT-vfD9HXUACvkyFxDZGw==
+node1-1  | 
+node1-1  | packet reached destination: yQ_IuiyHWZw= message4 from node2
 node3-1  | 
-node3-1  | received from 4: receipt HBc7ZtCf2WKQ5KposJexlz6w2p0N3xj7H_lp7luuj1ZgqdkolLB-3qJh4_IvXnTljfTzrx2C1NDvqedkEHSYxgSdJEm3Ksh-oKmsbcAoKr_0TC8eFYCdc1rkMBDe-k9aUrbXPjNItgZvW762X6ae4oXbz6Zugnn2vW4cy1sbRfORFY3ly5VzvUJtOdf5NSTKXE-Uj_ec_Wyy62mwKKEU_5c=
-node1-1  | 
-node1-1  | received from 4: BjG4cRErSrPaGfREcRXHT7x1k9g6p3ahJydNT6JOzyvQqGLXV9u8kGHsuOURkSXPShngsk219nwLimRaqi7ngX6zDufveOm-19BRSLSI4cegGkJTSxNNOmBEADLqeAEwcK0w7r98kgFnwTlhbAObJ-QqrsBoMnlf6fJnRuvso9Fm1Xc14FOcvnE_e0z9zIadtCrkEbMt13z79ICr7QtmhklOOg==
-node1-1  | 
-node1-1  | packet reached destination: vX7B2NY2Xno= message4 from node2
-node4-1  | 
-node4-1  | received from 1: receipt 5E7YRk0T2B5VejTxXy0G8ypzpu8F1C3B-g0fmfs9im3sZmwJjJy1t9_ZrruqlpF6QojHHD-d1p7HX3FDoq8VhXvWRB2q4DDyxdIO-dCjVBN8pVUNuYh-XgOQ43oGEEQDNdQejwmu6NG1cOjDOizvZzVFsUonL4Mh9x_7WB53B-HTgqZ5Q4GcFSXWH7YjCpnxgaEZTy_TVMy_57bK0upVx1g=
+node3-1  | received from 1: receipt 47U_O1-MosHRv9yTP3TN9WeNQBzFTy2RmdT76V5UO2KlShSHgxPs0Ds03tn6XsErEEJ0hdLSM6_pw48AM-svX7NEMSgTYRas7lAsugGoUNAOtJNxuIwY8r3jTkS_bdFYppHSnl7jIREe44hgYUKlBQJcmyNTRaG7JXk7Opii6Rn8P--sm8rI9sVGjwczyskYXXPU9SdPr-uG0nBvj6fld94=
